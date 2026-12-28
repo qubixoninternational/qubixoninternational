@@ -4,7 +4,7 @@
 
 ### Smart Solutions for Growing Businesses
 
-[![Website](https://img.shields.io/badge/Website-qubixon.com-2f6fed?style=for-the-badge&logo=google-chrome&logoColor=white)](https://qubixon.com)
+[![Website](https://img.shields.io/badge/Website-qubixoninternational.vercel.app-2f6fed?style=for-the-badge&logo=google-chrome&logoColor=white)](https://qubixoninternational.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Qubixon%20International-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/qubixon)
 [![Facebook](https://img.shields.io/badge/Facebook-Qubixon%20International-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/qubixon)
 
@@ -69,8 +69,8 @@ We're always open to collaboration, partnerships, and new projects.
 
 | Channel | Contact |
 |---------|---------|
-| 🌐 Website | [qubixon.com](https://qubixon.com) |
-| 📧 Email | info@qubixon.com |
+| 🌐 Website | [qubixoninternational.vercel.app](https://qubixoninternational.vercel.app) |
+| 📧 Email | qubixoninternational@gmail.com |
 | 💼 LinkedIn | [Qubixon International](https://linkedin.com/company/qubixon) |
 | 📘 Facebook | [Qubixon International](https://facebook.com/qubixon) |
 
@@ -78,8 +78,8 @@ We're always open to collaboration, partnerships, and new projects.
 
 - [Finzaro ERP →](https://finzaro.com)
 - [Orbistro →](https://orbistro.com)
-- [Our Services →](https://qubixon.com/services)
-- [Contact Us →](https://qubixon.com/contact)
+- [Our Services →](https://qubixoninternational.vercel.app/services)
+- [Contact Us →](https://qubixoninternational.vercel.app/contact)
 
 ---
 
